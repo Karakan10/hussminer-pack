@@ -1,52 +1,52 @@
 {
   "versions": {
     "1.21": {
-      "version": "1.1.3+1.21",
-      "file": "HussMiner-1.1.3+1.21.jar",
-      "sha256": "934220fbd4f173893abb809e734f8274248a29755f8652601724b528a46a22a4",
-      "sig": "iZFqQtjVb0r88rXasGlnp2cimIYxI0/HCBUL7/nKQRB6NQyNc55rnPZLX1hWmVgA+n5wuhJWA7fJ7BVAVVdXCQ=="
+      "version": "2.0.1+1.21",
+      "file": "HussMiner-2.0.1+1.21.jar",
+      "sha256": "6d4f870a043d7624cac5dfb886dd71ab100e8fdba6819900b339ec731e13dd1b",
+      "sig": "piS6Y7k5pNLiDIF3SlnoTNYi7EM44odweuls6VNZNATAPX3yDyQQIEN03I6nHG+Pb0w5/taZGtOBzLPt3/97Cw=="
     },
     "1.21.1": {
-      "version": "1.1.3+1.21.1",
-      "file": "HussMiner-1.1.3+1.21.1.jar",
-      "sha256": "b8193d99cc4482a668fe0ca67ad683ffe0d596b1da684117585eaf15e7bbe4c4",
-      "sig": "OIxnX3wjzC+zOW8Qb+ZBbfVFZO9Oo/XvsluHCaYSuno6EVOfKAuVrAAorK5i2YGUE2yb4/b1Cs6OfEH0QRJzBQ=="
+      "version": "2.0.1+1.21.1",
+      "file": "HussMiner-2.0.1+1.21.1.jar",
+      "sha256": "e92f39c7ce801985011a3c33ac1eb36bc733c7751f56a00e2702da78958bdc9a",
+      "sig": "fGMBPVFGCe0ZYjZjvPyHiT7JU5n52fHLq1yeS8AjHXIVX2MCuCM2bKHl3jA5SE8qmg7L6VPM0/iWInJ+mH2SBQ=="
     },
     "1.21.4": {
-      "version": "1.1.3+1.21.4",
-      "file": "HussMiner-1.1.3+1.21.4.jar",
-      "sha256": "cb100b8f9e7200e31b2160aad3666c7f915ff60d0541f89a51fc149c4bc77b38",
-      "sig": "LCElxoa0cT/MTPRQNVisV6VJRCNY3VJkddW33Z7hUB+ks0CpW6H9uKEmJ/hYw9u7ZL8gGJliH1Igq5YtBwInAw=="
+      "version": "2.0.1+1.21.4",
+      "file": "HussMiner-2.0.1+1.21.4.jar",
+      "sha256": "bb2f889d90cb2cc2e3ac1a2cb1d2cbd64c75ccd49f561ba123a082a37389f60e",
+      "sig": "rRc+rUQL4+z3+wBvNV8YSy/oeV7cYrPGnyoohgSSlq9dc46cQoBXQp1VeG0C6E1yhvlX3arcXpeSMgmOvRZoCg=="
     },
     "1.21.5": {
-      "version": "1.1.3+1.21.5",
-      "file": "HussMiner-1.1.3+1.21.5.jar",
-      "sha256": "a16e5215315e2cbd988e449f766dc69ce278a0db515e54a99ffb6fd1bb858084",
-      "sig": "ywyj4nd1zTUmkA5q0Cy9nKT4yb5iMqr0KKe66CMH0CSPl76MMMxWm++r/pQOp52KAGxGw2py8spJtkAoMpFXDw=="
+      "version": "2.0.1+1.21.5",
+      "file": "HussMiner-2.0.1+1.21.5.jar",
+      "sha256": "d45c970569cca2b3bf320adee6c8269e74ae9c980eb16dac7b07ff2c121cb35e",
+      "sig": "N2bsfrt37/F6mj/Y1OKTkVOBiEe1KS2iRud69S6Z53VSRTCNFXcNkcmjDMpc+HpxeXQjgMOBTrNx4BQmc0dyBA=="
     },
     "1.21.8": {
-      "version": "1.1.3+1.21.8",
-      "file": "HussMiner-1.1.3+1.21.8.jar",
-      "sha256": "f468b803c3f3c9ffe46d649bb1e104c6db2e9ce365bf94de61c0cbd79250be91",
-      "sig": "rJVuSO5aoJdJF3WieBaHognrFvqzO4B/NnP7IvRHclIiLnqvrziBE6BJ4yLY6gwQly7Mw0VNtlg33HVVcATnDg=="
+      "version": "2.0.1+1.21.8",
+      "file": "HussMiner-2.0.1+1.21.8.jar",
+      "sha256": "ac27ee2505e43a4406e4cbdf3a090404d5caa1d5b6f3dab403222397d872ec9f",
+      "sig": "BsmzZVbTtvLLwgATXfQ2AwIkh0v7prOlxRPjG//pCrKdqxBIbhDANxJclek+/nI19jM5sZgbjSUyNiregouAAA=="
     },
     "1.21.10": {
-      "version": "1.1.3+1.21.10",
-      "file": "HussMiner-1.1.3+1.21.10.jar",
-      "sha256": "a26df18e77fbc1521b00bd246fbf897b173c0fb36419a0f76b131cfc20e76f4d",
-      "sig": "CvdCu+7skPr8nLSxlLIailZM1QL19MOUidN7fpY682xGthZT5i1mrORcUyscX6NVezqKa/4zqggqZOo+6RcBAg=="
+      "version": "2.0.1+1.21.10",
+      "file": "HussMiner-2.0.1+1.21.10.jar",
+      "sha256": "151a594c1eb434856157809b6f3a00c6dc76ca7349a4ddbbe95bd27b59e2aa1f",
+      "sig": "4o8+uYExrjWTHIHZZDU8i0azssuDEFakoqYt9ZFzG1bz7Mpj3DAf1wugnQHnT2pq0lXQXmANVqTzO6Bv3SBBDQ=="
     },
     "1.21.11": {
-      "version": "1.1.3+1.21.11",
-      "file": "HussMiner-1.1.3+1.21.11.jar",
-      "sha256": "b864c6efbd93b88c8c0a93f90021280f69c14cdb11896a65c2b8b2ad347ef480",
-      "sig": "t/bUu3rUIRVGLTdqhyuaIirQVZniI9iOBcKayRS3ih2QV0gVAh7frndKND4FAuRxFCADqeGFV1EFJWe5BNQrBg=="
+      "version": "2.0.1+1.21.11",
+      "file": "HussMiner-2.0.1+1.21.11.jar",
+      "sha256": "adea1328e302de38bd7ebad46c102abe5a82cd39c2c3b3ccf67062223b554562",
+      "sig": "ap2vCCqGAkGwIEyCC2brE2dg3j4kxhNRxWSgEfUiVwj9+xlYnYVyiOAmztLNlHeVy7glHbjoC8ceEkTGXugmAw=="
     },
     "26.3": {
-      "version": "1.1.3+26.3",
-      "file": "HussMiner-1.1.3+26.3.jar",
-      "sha256": "1efa8c2850ba3449f516d0536c2142a5fb4377ee7bb70bdb86eefb751462a9c8",
-      "sig": "mnY38UudCl3AyS7wxhBK91375o6kIRXiaGQfjlJ8b5p3QW7/zcvLGQZQ7NZWH32k3+1f5OS7P/OUhXYJxCKqDw=="
+      "version": "2.0.1+26.3",
+      "file": "HussMiner-2.0.1+26.3.jar",
+      "sha256": "ec5088163e1170e9d320c972d4589f691ec57414024d17c17dfe25cc2e4faf6a",
+      "sig": "xjP34koQba8yhJy+4yEthxnsSuZk0kcGdYab1m+rYnWRHtzWb1K1cySf5tNg+QpXwjwO1QldPIe4NiCXvNNnBQ=="
     }
   }
 }
